@@ -41,3 +41,6 @@ yarn-error.log
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Old unused duplicate of public/assets (not referenced by the code)
+/public/assets1/
