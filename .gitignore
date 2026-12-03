@@ -1,0 +1,43 @@
+# Secrets / environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+firebase*.json
+
+# Dependencies (install with composer install / npm install)
+/vendor/
+/node_modules/
+
+# User uploads & personal data (photos, ID proofs, QR passes)
+/public/uploads/
+/public/storage
+/public/hot
+/storage/*.key
+/storage/app/*
+!/storage/app/.gitignore
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/*.lock
+/storage/logs/*
+!/storage/**/.gitignore
+
+# Backups, archives, logs, server-specific files
+*.zip
+*.sql
+*.log
+error_log
+/mycron
+/cgi-bin/
+.htaccess.phpupgrader.*
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
